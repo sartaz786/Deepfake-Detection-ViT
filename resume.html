@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashirwad Rai - Resume</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --text-color: #0f172a;
+            --light-text: #4b5563;
+            --border-color: #cbd5e1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #e2e8f0;
+            margin: 0;
+            padding: 20px;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .resume-container {
+            width: 210mm;
+            max-height: 297mm; 
+            margin: 0 auto;
+            background: white;
+            padding: 25px 35px; 
+            box-sizing: border-box;
+        }
+
+        .controls {
+            text-align: center;
+            margin-bottom: 15px;
+            font-family: sans-serif;
+            font-size: 14px;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 8px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 26px;
+            color: var(--primary-color);
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            font-size: 11.5px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            color: var(--text-color);
+            line-height: 1.2;
+        }
+
+        .contact-info span { display: flex; align-items: center; gap: 5px; }
+        .contact-info a { color: var(--text-color); text-decoration: none; }
+
+        /* SECTIONS */
+        h2 {
+            font-size: 14px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 2px;
+            margin-top: 12px;
+            margin-bottom: 6px;
+            font-weight: 800;
+        }
+
+        .summary {
+            font-size: 11.5px;
+            line-height: 1.4;
+            text-align: justify;
+            color: #111;
+        }
+
+        /* EXPERIENCE & PROJECTS */
+        .entry { margin-bottom: 8px; }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 1px;
+        }
+
+        .role { font-weight: 700; font-size: 13px; color: #000; }
+        .company { font-weight: 600; color: var(--primary-color); font-size: 13px; }
+        .date { font-size: 11px; color: var(--light-text); font-style: italic; }
+
+        ul { margin: 2px 0; padding-left: 15px; }
+        
+        li {
+            font-size: 11.5px;
+            line-height: 1.3;
+            margin-bottom: 2px;
+            color: #222;
+        }
+
+        /* SKILLS GRID - FIXED CLASSIFICATION */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2px 10px;
+            font-size: 11.5px;
+            margin-bottom: 5px;
+        }
+
+        .skill-category {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-right: 4px;
+        }
+
+        /* EDUCATION & AWARDS */
+        .education-entry {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin-bottom: 1px;
+        }
+        
+        strong { font-weight: 700; color: #000; }
+
+        @media print {
+            body { background: white; margin: 0; padding: 0; }
+            .controls { display: none !important; } 
+            .resume-container { box-shadow: none; padding: 25px 35px; width: 100%; margin: 0; }
+            @page { margin: 0; size: A4; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="controls">
+        <strong><i class="fas fa-check-circle"></i> Corrected & Finalized:</strong><br>
+        Moved OOP and DSA to "Core Fundamentals".<br>
+        Press <strong>Ctrl + P</strong>. Set Margins to <strong>"None"</strong>.
+    </div>
+
+    <div class="resume-container">
+        <header>
+            <h1>Ashirwad Rai</h1>
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> Bhilai, India</span>
+                <span><i class="fas fa-phone"></i> +91 6202950670</span>
+                <span><i class="fas fa-envelope"></i> ashirwadrai5879@outlook.com</span>
+                <span><i class="fab fa-linkedin"></i> linkedin.com/in/ashirwad-rai-b5a3a4278/</span>
+                <span><i class="fab fa-github"></i> github.com/XMrNooBX</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <div class="summary">
+                Final-year B.Tech (AI) student and <strong>Software Developer</strong> with expertise in <strong>Object-Oriented Programming (OOP)</strong>, <strong>Backend Engineering</strong>, and GenAI. Experienced in the full <strong>SDLC</strong>, building scalable <strong>REST APIs</strong> with <strong>Authentication</strong>, and deploying to <strong>AWS (EC2, S3)</strong>. Proficient in <strong>Agile/Scrum</strong> workflows, <strong>Debugging</strong>, and solving complex problems using <strong>Data Structures & Algorithms (DSA)</strong>.
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section>
+            <h2>Experience</h2>
+            
+            <div class="entry">
+                <div class="entry-header">
+                    <div><span class="role">Backend Developer Intern</span> | <span class="company">Conic Works</span></div>
+                    <span class="date">Oct 2025 - Present</span>
+                </div>
+                <ul>
+                    <li>Designed robust <strong>REST API</strong> endpoints using <strong>FastAPI</strong>, implementing <strong>Authentication (JWT)</strong> and global <strong>Error Handling</strong>.</li>
+                    <li>Optimized application <strong>Scalability</strong> and deployed containerized microservices on <strong>AWS (EC2)</strong> using <strong>Docker</strong>.</li>
+                    <li>Collaborated in an <strong>Agile/Scrum</strong> environment using <strong>Jira</strong>, conducting code reviews and ensuring <strong>Unit Testing</strong> coverage.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div><span class="role">Data Champion Intern</span> | <span class="company">DeepThought</span></div>
+                    <span class="date">3 Months</span>
+                </div>
+                <ul>
+                    <li>Automated ETL pipelines using Python scripts to perform <strong>CRUD Operations</strong> via Google Sheets API, ensuring data validation.</li>
+                    <li>Analyzed marketing datasets to derive insights, optimizing data processing workflows and reducing manual effort by 50%.</li>
+                    <li>Built <strong>Data Visualization</strong> tools to synchronize data across platforms, improving decision-making speed for stakeholders.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section>
+            <h2>Key Projects</h2>
+            
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="role">RAG-Powered Study GenAI Assistant</span>
+                    <span class="date">Python, Pinecone, LangChain</span>
+                </div>
+                <ul>
+                    <li>Developed a multimodal <strong>Retrieval-Augmented Generation (RAG)</strong> system answering queries from PDFs and YouTube videos.</li>
+                    <li>Implemented <strong>API Integration</strong> with <strong>Pinecone Vector Database</strong> for high-speed semantic search and embeddings.</li>
+                    <li>Designed a modular architecture following <strong>OOP principles</strong> to handle video links, images, and text concurrently.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="role">Autonomous Web Scraping Agent</span>
+                    <span class="date">Python, Selenium, MySQL</span>
+                </div>
+                <ul>
+                    <li>Architected an <strong>Agentic AI</strong> workflow to scrape competitor data and store it in <strong>SQL (MySQL)</strong> with optimized <strong>Indexing</strong>.</li>
+                    <li>Implemented robust <strong>Database Design</strong> and anti-bot handling techniques to ensure reliable data extraction.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="role">Traffic Flow Simulation System</span>
+                    <span class="date">C++, DSA, Linux</span>
+                </div>
+                <ul>
+                    <li>Built a high-performance simulation in <strong>C++</strong> utilizing <strong>Data Structures & Algorithms</strong> to optimize <strong>Time Complexity</strong>.</li>
+                    <li>Demonstrated low-level <strong>Code Optimization</strong> and memory management proficiency in a Linux environment.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section>
+            <h2>Technical Skills & Languages</h2>
+            <div class="skills-grid">
+                <div><span class="skill-category">Languages:</span> Python, C++, C, SQL, R</div>
+                <div><span class="skill-category">Core Concepts:</span> <strong>Data Structures (DSA)</strong>, <strong>OOP</strong>, SDLC, System Design</div>
+                <div><span class="skill-category">Backend:</span> FastAPI, <strong>REST API Design</strong>, Auth (JWT)</div>
+                <div><span class="skill-category">Cloud/DevOps:</span> AWS (<strong>EC2, S3</strong>), Docker, Linux (<strong>Bash</strong>)</div>
+                <div><span class="skill-category">AI/ML:</span> GenAI (RAG, Agents), Pinecone, Embeddings</div>
+                <div style="grid-column: 1 / -1; margin-top: 2px; padding-top: 2px; border-top: 1px dashed #cbd5e1;">
+                    <span class="skill-category">Human Languages:</span> English (Fluent), Hindi (Native), Bhojpuri (Native), <strong>Japanese (Intermediate)</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section>
+            <h2>Education</h2>
+            <div class="education-entry">
+                <span><strong>B.Tech (Hons), CS & Engineering (AI Specialization)</strong></span>
+                <span>2022 - 2026</span>
+            </div>
+            <div style="font-size: 11.5px; color: #555; margin-bottom: 2px;">Chhattisgarh Swami Vivekananda Technical University, Bhilai</div>
+            
+            <div class="education-entry">
+                <span><strong>Senior Secondary (XII)</strong> | S.P. JAIN College (BSEB)</span>
+                <span>2020</span>
+            </div>
+        </section>
+
+        <!-- AWARDS -->
+        <section>
+            <h2>Awards & Achievements</h2>
+            <ul style="margin-top: 2px;">
+                <li><strong>5-Star C & Python Programmer</strong> on HackerRank.</li>
+                <li><strong>170+ Problems Solved</strong> on LeetCode (Data Structures & Algorithms).</li>
+                <li><strong>Team Lead & Campus Winner:</strong> Led a team of 6 in the <strong>Smart India Hackathon</strong> (Internal Round).</li>
+                <li><strong>Winner:</strong> Secured 1st place in College-Level Competitive programming.</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
